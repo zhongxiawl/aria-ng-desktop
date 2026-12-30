@@ -1,0 +1,27 @@
+# 构建产物
+/dist/
+/bin/
+/dist-runtime/
+
+# 下载/打包阶段的中间素材（SDK、原生库、下载缓存）
+/_stage/
+
+# 成品压缩包
+*.zip
+
+# 本地配置与内核二进制
+config.json
+*.tmp
+
+# 运行时数据与缓存
+/data/
+/logs/
+/downloads/
+*.WebView2*
+
+# AriaNg 静态产物（打包阶段放入 web/）
+/web/js/
+/web/css/
+/web/fonts/
+/web/fonts/**
+/web/langs/
